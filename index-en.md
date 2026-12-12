@@ -202,7 +202,7 @@ Measurement configuration and testing, plus a reporting trial. No increases in s
 
 ## About Arturo
 
-Chief Operating Officer and partner at AMEZ CFO. I lead financial analysis and how the team organises and delivers its work. Previously, I was a financial analyst for companies across several sectors.
+I work as an outsourced CFO and FP&A specialist for small and medium-sized businesses. I help their leadership teams decide when to review pricing, seek financing or negotiate payment terms. At AMEZ CFO, I am COO and a partner. I lead and train the financial analysis team.
 
 As a co-founder of Butter, I translate financial judgement into product rules and user experience alongside the technical team. I also design and develop AI-assisted tools for my own finance practice, with calculations and scope under validation.
 

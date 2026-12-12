@@ -3,20 +3,20 @@
   "owner": "Arturo Villagomez",
   "artifacts": {
     "index.md": {
-      "sha256": "60a520330cac52a010cac4db45fcad3b91a3e951cfcbf86143f29a4914f4dfdb",
-      "bytes": 10231
+      "sha256": "ff0a4eb34768c0f5c724d1e0050681e97034e47197c2523ed7db04730094da9b",
+      "bytes": 10317
     },
     "index.html": {
-      "sha256": "585877508497eaf3b8d94aa87596567506327a5ceb456e62b5319896c8025d0a",
-      "bytes": 78277
+      "sha256": "78a3e1c44ad330b935bad4505220df6779aaf60bbe3f3f5be58cb80354888f31",
+      "bytes": 78446
     },
     "index-en.md": {
-      "sha256": "b5fc283658be943565566f80636b0c1eb67ac19f4623ec5bb82dee237a783b1b",
-      "bytes": 9718
+      "sha256": "a489f2b1c11bfc5faf1766bf6c86e61c3079ea0558d8e4b3153e8b071f906554",
+      "bytes": 9791
     },
     "index-en.html": {
-      "sha256": "becc5af57708b05f3322e45cac22da9184300d03d257de774f58521c8dca9692",
-      "bytes": 77744
+      "sha256": "b465dcf2de95bf623e831608c37a5f776047133ebc140f5fc4a88dd5f1eff5f0",
+      "bytes": 77906
     },
     "projects/amez-cfo/index.md": {
       "sha256": "442ef886bcb9d7af1d35c172d01419c9dd5ca21f2b75cb837d8f38fe14e91f9b",
@@ -115,12 +115,12 @@
       "bytes": 1961
     },
     "about/index.html": {
-      "sha256": "b0a4f41b01ff3950de1296e31f165db027ad659120c003b816f20d5127c9c0da",
-      "bytes": 4059
+      "sha256": "a04533fa52983e3a6b620908412dff617e7cf912c77ae5ca15b867cc837500ae",
+      "bytes": 4149
     },
     "about/index.md": {
-      "sha256": "00194187d7c251da76fe30d26e8199e2571cce0bc5a5ea4f806165b45c2786b4",
-      "bytes": 790
+      "sha256": "2dc2a9a6697a3b97dec304320a8f3a7b0b1e91443a5cca8d039be2f88dad8707",
+      "bytes": 876
     },
     "contact/index.html": {
       "sha256": "f1a2219834d0dc98f7d415ea08ddba7ef14804c8de5d51c45c73e9bf7a7d547a",
