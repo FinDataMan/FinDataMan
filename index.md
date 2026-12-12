@@ -202,7 +202,7 @@ Configuración y pruebas de medición; prueba de informes. No se atribuyen aumen
 
 ## Sobre Arturo
 
-Director de Operaciones y socio en AMEZ CFO. Dirijo el análisis financiero y la forma en que el equipo organiza y entrega su trabajo. Antes, fui analista financiero para empresas de varios sectores.
+Trabajo como CFO externo y especialista en FP&A para pymes. Ayudo a sus equipos directivos a decidir qué precios revisar, cuándo financiarse y qué condiciones de cobro negociar. En AMEZ CFO soy director de Operaciones (COO) y socio. Dirijo y formo al equipo de análisis financiero.
 
 Como cofundador de Butter, traduzco criterio financiero en reglas y experiencia de producto junto al equipo técnico. También diseño y desarrollo con IA herramientas para mi práctica financiera, con sus cálculos y alcances en validación.
 
